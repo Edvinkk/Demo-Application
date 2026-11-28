@@ -44,7 +44,7 @@ def calculate_delivery(discounted_total):
         raise ValueError("Invalid total.")
     
     #Delivery is free at 50 euro or more after discounts.
-    if discounted_total >= 5000:
+    if discounted_total > 5000:
         return 0
     
     #Otherwise charge 5 euro for delivery.
